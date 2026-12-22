@@ -29,10 +29,9 @@ function initTypedText() {
   if (!typedElement) return;
 
   const phrases = [
-    'Flutter Developer',
-    'ASP.NET Core Developer',
-    'Backend Engineer',
-    'Mobile Application Developer'
+    'ERP, Delivery & Ride-Hailing Apps',
+    'iOS & Android with Flutter',
+    'ASP.NET Core APIs'
   ];
 
   let phraseIndex = 0;

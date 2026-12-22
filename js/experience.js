@@ -11,14 +11,21 @@ const experienceData = [
     role: "Mid-level Flutter Developer",
     company: "Engaz Technology",
     location: "Remote",
-    desc: "Designed and developed 15+ cross-platform mobile applications for clients across Saudi Arabia, Jordan, Libya, Iraq, and Egypt. Led architecture decisions and implemented complex business logic with clean code practices."
+    desc: "Contributed to designing and developing 15+ cross-platform mobile applications for clients in Saudi Arabia, Jordan, Libya, Iraq, Morocco and Egypt, including Deals, Aqaraty and Amaly."
+  },
+  {
+    date: "Feb 2024 — Feb 2025",
+    role: "Military Service",
+    company: "Egyptian Armed Forces",
+    location: "Egypt",
+    desc: "Completed mandatory military service."
   },
   {
     date: "Feb 2023 — Jan 2024",
     role: "Junior Flutter Developer",
     company: "A'mal Technology",
     location: "Hybrid",
-    desc: "Built the SALIS ERP system (25,000+ users). Implemented Employee Tracking with Geofencing and custom In-App Analytics Dashboards using Flutter Charts, achieving a 25% speed increase in decision-making and 35% boost in oversight and productivity."
+    desc: "Developed modules of the SALIS ERP system (25,000+ users in Saudi Arabia): employee tracking with geofenced work areas, in-app reporting and analytics, bonds management, missions tracking and attendance. Also enhanced the invoice, orders and authentication modules."
   },
   {
     date: "Sep 2022 — Aug 2023",
