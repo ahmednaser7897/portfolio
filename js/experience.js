@@ -22,9 +22,9 @@ const experienceData = [
   },
   {
     date: "Feb 2023 — Jan 2024",
-    role: "Junior Flutter Developer",
+    role: "Flutter Developer",
     company: "A'mal Technology",
-    location: "Hybrid",
+    location: "Remote",
     desc: "Developed modules of the SALIS ERP system (25,000+ users in Saudi Arabia): employee tracking with geofenced work areas, in-app reporting and analytics, bonds management, missions tracking and attendance. Also enhanced the invoice, orders and authentication modules."
   },
   {
