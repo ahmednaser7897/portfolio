@@ -1,33 +1,13 @@
 const projectsData = [
   {
-    name: "Academy",
-    icon: "server",
-    badge: "Independent Backend Project",
-    desc: "An ASP.NET Core backend solution built using a Clean Architecture-oriented, multi-layer architecture, separating Domain, Application, Infrastructure, and Presentation responsibilities.\n\nThe project integrates Entity Framework Core with SQL Server, dependency registration, application localization, centralized exception handling middleware, structured logging with Serilog, and API documentation.",
-    layers: "Domain • Application • Infrastructure • Presentation",
-    tags: ["C#", ".NET 10", "ASP.NET Core", "Clean Architecture", "EF Core", "SQL Server", "MediatR", "Serilog", "Swagger"],
-    links: [
-      { icon: "github", text: "GitHub Repository", url: "https://github.com/ahmednaser7897/Academy" }
-    ]
-  },
-  {
     name: "SALIS ERP System",
     icon: "building-2",
-    desc: "A comprehensive Enterprise Resource Planning (ERP) suite with specialized Admin and Sales mobile applications developed in Flutter. Facilitates real-time inventory tracking, sales management, and business operations.",
+    desc: "A comprehensive Enterprise Resource Planning (ERP) suite with specialized Admin and Sales mobile applications developed in Flutter. I worked on employee tracking with geofencing, in-app reporting, bonds, missions and attendance modules.",
     users: "25,000+ users in Saudi Arabia",
     tags: ["Flutter", "ERP", "REST API"],
     links: [
       { icon: "globe", text: "Website", url: "https://saliserp.com/" },
       { icon: "external-link", text: "Demo", url: "https://drive.google.com/drive/folders/1YLWIVcD015nCb5XvEn3SN2p-bLEFL-r3" }
-    ]
-  },
-  {
-    name: "Hala Car",
-    icon: "car",
-    desc: "Built a feature-rich car marketplace application with advanced search, smart filtering, favorites, and secure user authentication. Implemented an AI chat assistant that provides personalized vehicle recommendations based on users' requirements, delivering a seamless and intelligent buying experience.",
-    tags: ["Flutter", "AI Chat", "Marketplace"],
-    links: [
-      { icon: "external-link", text: "Demo", url: "https://drive.google.com/drive/folders/1EJ5hpgpyM7oelmUMH_jgSQ40TAi02OsO?usp=sharing" }
     ]
   },
   {
@@ -40,6 +20,26 @@ const projectsData = [
       { icon: "smartphone", text: "App Store", url: "https://apps.apple.com/us/app/deals-shop-%D8%AF%D9%8A%D9%84%D8%B2-%D8%B4%D9%88%D8%A8/id6751503786" },
       { icon: "shopping-cart", text: "Shop App", url: "https://play.google.com/store/apps/details?id=engaz.technology.deals.shop" },
       { icon: "car", text: "Captain", url: "https://play.google.com/store/apps/details?id=com.engaz.massarCaptainsApp" }
+    ]
+  },
+  {
+    name: "Academy",
+    icon: "server",
+    badge: "Independent Backend Project",
+    desc: "An ASP.NET Core backend solution built using a Clean Architecture-oriented, multi-layer architecture, separating Domain, Application, Infrastructure, and Presentation responsibilities.\n\nThe project integrates Entity Framework Core with SQL Server, dependency registration, application localization, centralized exception handling middleware, structured logging with Serilog, and API documentation.",
+    layers: "Domain • Application • Infrastructure • Presentation",
+    tags: ["C#", ".NET 10", "ASP.NET Core", "Clean Architecture", "EF Core", "SQL Server", "MediatR", "Serilog", "Swagger"],
+    links: [
+      { icon: "github", text: "GitHub Repository", url: "https://github.com/ahmednaser7897/Academy" }
+    ]
+  },
+  {
+    name: "Hala Car",
+    icon: "car",
+    desc: "Built a feature-rich car marketplace application with advanced search, smart filtering, favorites, and secure user authentication. Implemented an AI chat assistant that provides personalized vehicle recommendations based on users' requirements, delivering a seamless and intelligent buying experience.",
+    tags: ["Flutter", "AI Chat", "Marketplace"],
+    links: [
+      { icon: "external-link", text: "Demo", url: "https://drive.google.com/drive/folders/1EJ5hpgpyM7oelmUMH_jgSQ40TAi02OsO?usp=sharing" }
     ]
   },
   {

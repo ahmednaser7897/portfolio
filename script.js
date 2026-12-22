@@ -30,9 +30,8 @@ function initTypedText() {
 
   const phrases = [
     'Flutter Developer',
-    'ASP.NET Core Developer',
-    'Backend Engineer',
-    'Mobile Application Developer'
+    'ASP.NET Core Backend Developer',
+    'Mobile Apps & REST APIs'
   ];
 
   let phraseIndex = 0;

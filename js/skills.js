@@ -50,8 +50,7 @@ const skillsData = [
           "Custom Middlewares",
           "Global Exception Handling",
           "Custom Exceptions",
-          "Action Filters",
-          "Custom Attributes"
+          "Action Filters"
         ]
       },
       {
@@ -59,7 +58,6 @@ const skillsData = [
         items: [
           "Model Validation",
           "Custom Validation Attributes",
-          "ValidateModelAttribute",
           "API Localization (Arabic & English)",
           "Pagination",
           "Filtering",
@@ -70,7 +68,7 @@ const skillsData = [
         title: "Logging & Documentation",
         items: [
           "Serilog",
-          "Swagger Extensions"
+          "Swagger / OpenAPI"
         ]
       },
       {
@@ -81,7 +79,6 @@ const skillsData = [
           "File Handling",
           "Serialization & Deserialization",
           "Reflection & Assembly Scanning",
-          "Global Using Directives",
           "Custom Configuration"
         ]
       }
@@ -132,24 +129,9 @@ const skillsData = [
           "Code First",
           "Migrations",
           "Fluent API",
-          "IEntityTypeConfiguration",
           "EF Core Interceptors",
           "LINQ",
           "CRUD Operations"
-        ]
-      },
-      {
-        title: "Database Contexts",
-        items: [
-          "AppDbContext",
-          "IdentityDbContext"
-        ]
-      },
-      {
-        title: "Custom Configurations & Schema",
-        items: [
-          "CourseConfiguration : IEntityTypeConfiguration<Course>",
-          "AppDbContext : IdentityDbContext<ApplicationUser>"
         ]
       }
     ]
@@ -207,14 +189,6 @@ const skillsData = [
           "Policies",
           "Custom Authorization Requirements",
           "Custom Identity User"
-        ]
-      },
-      {
-        title: "Custom Security Implementations",
-        items: [
-          "Custom Claims Principal Factory",
-          "MustHaveImageRequirements",
-          "AppUserClaimsPrincipalFactory"
         ]
       }
     ]
@@ -359,25 +333,6 @@ const skillsData = [
 
   // ===== ROW 6: Contracts & Development Tooling =====
   {
-    id: "interfaces",
-    category: "Interfaces & Abstractions",
-    domain: "architecture",
-    domainLabel: "Contracts & Abstractions",
-    icon: "code-2",
-    groups: [
-      {
-        title: "Domain Contracts & Specifications",
-        items: [
-          "ISoftDeleteEntity",
-          "IAuditableEntity",
-          "IBaseRepository",
-          "IUnitOfWork",
-          "ISpecification"
-        ]
-      }
-    ]
-  },
-  {
     id: "tools",
     category: "Developer Tools & AI",
     domain: "tools",
@@ -398,7 +353,7 @@ const skillsData = [
         items: [
           "Antigravity",
           "Cursor",
-          "Cloud AI",
+          "Claude",
           "Windsurf",
           "GitHub Copilot",
           "ChatGPT"
