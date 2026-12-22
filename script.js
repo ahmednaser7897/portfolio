@@ -29,9 +29,9 @@ function initTypedText() {
   if (!typedElement) return;
 
   const phrases = [
-    'ERP, Delivery & Ride-Hailing Apps',
-    'iOS & Android with Flutter',
-    'ASP.NET Core APIs'
+    'Flutter Developer',
+    'ASP.NET Core Backend Developer',
+    'Mobile Apps & REST APIs'
   ];
 
   let phraseIndex = 0;

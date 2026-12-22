@@ -1,6 +1,6 @@
 const aboutData = {
   stats: [
-    { number: "2022", label: "Building Apps Since" },
+    { number: "2022", label: "Building Software Since" },
     { number: "15+", label: "Apps Contributed To" },
     { number: "25K+", label: "Users on SALIS ERP" }
   ],
